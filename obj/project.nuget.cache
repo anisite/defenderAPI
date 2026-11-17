@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "whpi9dxoebE=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\infol\\source\\repos\\defenderAPI\\DefenderApi.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\infol\\.nuget\\packages\\microsoft.extensions.hosting.windowsservices\\10.0.0\\microsoft.extensions.hosting.windowsservices.10.0.0.nupkg.sha512",
+    "C:\\Users\\infol\\.nuget\\packages\\system.serviceprocess.servicecontroller\\10.0.0\\system.serviceprocess.servicecontroller.10.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
