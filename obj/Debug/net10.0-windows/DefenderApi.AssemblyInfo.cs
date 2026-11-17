@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("DefenderApi")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+051d24f61f83842f62d2c8a1d2bc6a61399b583c")]
 [assembly: System.Reflection.AssemblyProductAttribute("DefenderApi")]
 [assembly: System.Reflection.AssemblyTitleAttribute("DefenderApi")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

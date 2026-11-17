@@ -10,6 +10,9 @@ public sealed class ScannerOptions
     /// <summary>Dossier temporaire des fichiers uploadés. Vide = %TEMP%\defenderapi.</summary>
     public string ScanDirectory { get; set; } = "";
 
+    /// <summary>Passe -CpuThrottling à MpCmdRun : le scan respecte le plafond CPU Defender (défaut 50 %). Plus lent mais plus doux pour le serveur.</summary>
+    public bool CpuThrottling { get; set; } = true;
+
     /// <summary>Intervalle de l'auto-test EICAR en heures (0 = désactivé).</summary>
     public int SelfTestIntervalHours { get; set; } = 24;
 

@@ -81,7 +81,7 @@ public sealed class SelfTestService : BackgroundService
                 {
                     ScanStatus.Infected => new(true, DateTimeOffset.UtcNow, sw.ElapsedMilliseconds, r.Threat, "Détecté par le scan à la demande."),
                     ScanStatus.Clean => new(false, DateTimeOffset.UtcNow, sw.ElapsedMilliseconds, null,
-                        "EICAR NON détecté : exclusion, mode passif ou Defender désactivé ?"),
+                        "EICAR NON détecté : Defender désactivé, en mode passif ou signatures absentes ?"),
                     _ when !File.Exists(path) => new(true, DateTimeOffset.UtcNow, sw.ElapsedMilliseconds, null, "Fichier supprimé pendant le scan."),
                     _ => new(false, DateTimeOffset.UtcNow, sw.ElapsedMilliseconds, null, "Erreur de scan : " + r.Detail),
                 };

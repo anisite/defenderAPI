@@ -39,9 +39,11 @@ sc.exe start DefenderApi
 
 ## Points d'attention
 
-- **Ne pas exclure** `ScanDirectory` (ni `%TEMP%\defenderapi`) de Defender, sinon le scan est contourné.
+- Options passées à `MpCmdRun` : `-DisableRemediation` (exclusions Defender **ignorées**, archives scannées, aucune action sur le fichier),
+  `-ReturnHR` (code de sortie = HRESULT : `0` sain, `0x80501003` menace, autre = erreur, sans confusion menace/erreur)
+  et `-CpuThrottling` (respecte le plafond CPU de la politique, `ScanAvgCPULoadFactor`, 50 % par défaut ; `Scanner:CpuThrottling=false` pour l'enlever).
+- Exclure `ScanDirectory` de Defender n'empêche donc pas le scan à la demande, mais désactive la protection temps réel sur ce dossier : à éviter.
 - La protection temps réel peut supprimer le fichier dès son écriture : l'API répond alors `infected` avec `detail` explicatif.
-- `-DisableRemediation` empêche MpCmdRun de nettoyer le fichier ; le fichier uploadé est de toute façon supprimé après le scan.
 - Defender se met à jour tout seul selon la politique du serveur (Windows Update / WSUS / GPO). Pour figer les signatures,
   il faut le configurer côté système (GPO « Signature Updates »), pas dans cette API.
 - Mettre l'API derrière HTTPS (reverse proxy IIS/YARP ou certificat Kestrel) si elle sort du réseau interne.
